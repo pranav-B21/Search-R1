@@ -97,6 +97,8 @@ celerybeat-schedule
 # virtualenv
 venv/
 ENV/
+searchr1_env/
+retriever_env/
 
 # Spyder project settings
 .spyderproject
